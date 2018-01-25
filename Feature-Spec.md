@@ -32,3 +32,12 @@
 * Flybys: notify the user after their workout on potential matches they crossed paths with that morning ie: “You crossed paths with Bob around occom pond this morning” 
 * Analyze a users workout patterns to be able to suggest times to meet matches 
 * Push matches to connect early
+
+##### User Personas
+* Just a smart mid 20's man looking for possible love and new friends http://app.userforge.com/personas/xuutDWsb8nohJ9BK4
+
+* A slam poet, a fitness junkie, a philosopher-in-training http://app.userforge.com/personas/M6gi9TMP4svFt9Sns
+
+* Busy med student looking for love http://app.userforge.com/personas/nM9G2KZXaZMaZGdyv
+
+* On the road consultant, happily married runner http://app.userforge.com/personas/zJdCujqqWzatgHpht
