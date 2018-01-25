@@ -1,2 +1,5 @@
 Just a smart mid 20's man looking for possible love and new friends 
 http://app.userforge.com/personas/xuutDWsb8nohJ9BK4
+
+A slam poet, a fitness junkie, a philosopher-in-training
+http://app.userforge.com/personas/M6gi9TMP4svFt9Sns
