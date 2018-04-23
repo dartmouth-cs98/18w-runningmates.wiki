@@ -6,3 +6,6 @@ Drew:
 
 Sara:
 - My personal stretch goal is to implement a safety feature in our app. I would like to be able to assure our users that we are doing everything we can on our end to ensure their safety & protect their privacy. We could add a page where users can input emergency contacts and then when they begin a run they could go to a page that will notify us that they have begun, and then we will offer them a button that they can push for the duration of the run to indicate that they are in trouble and we will send their location to their emergency contact. We could also have a check-in at the end of the run to ensure the run went fine and the other user was not sketchy. 
+
+Jon:
+- My personal stretch is to help incorporate AppleHealthKit data into user accounts. I'd like to be able to make user signup easy for people with an iOS device that has health data the user would like in their RunningMates profile. Currently only users who decide to manually input their data or sign up with strava can have a full experience of our app, which is somewhat limiting.
