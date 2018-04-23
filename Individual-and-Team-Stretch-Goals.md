@@ -3,3 +3,6 @@ Divya:
 
 Drew:
 - Personal stretch goal: I would really like to implement our stretch goal of including more fitness APIs in our app (other than just Strava), such as Apple Watch and Nike Running Club. I think it would give a wider base of users the full experience of using our app; we would be able to facilitate better matches with more people. I think what is currently standing in our way is mostly a time issue; I think it will be a challenge to implement all of our critical features already, and integrating the Strava API with our app has already proven to be a huge challenge, and I imagine that other APIs might be similarly difficult to use.
+
+Sara:
+- My personal stretch goal is to implement a safety feature in our app. I would like to be able to assure our users that we are doing everything we can on our end to ensure their safety & protect their privacy. We could add a page where users can input emergency contacts and then when they begin a run they could go to a page that will notify us that they have begun, and then we will offer them a button that they can push for the duration of the run to indicate that they are in trouble and we will send their location to their emergency contact. We could also have a check-in at the end of the run to ensure the run went fine and the other user was not sketchy. 
