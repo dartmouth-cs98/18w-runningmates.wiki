@@ -1,2 +1,2 @@
 Divya:
-- Personal stretch goal: have a basic check-in feature for people who use the app (to promote accountability for people who have matched and have agreed to match up). This means having a feature that allows users to notify the app when they are meeting with their matches, as well as when their meetups have concluded. 
+- Personal stretch goal: have a basic check-in feature for people who use the app (to promote accountability for people who have matched and have agreed to meet up). This means having a feature that allows users to notify the app when they are meeting with their matches, as well as when their meetups have concluded. 
