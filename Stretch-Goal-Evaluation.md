@@ -9,3 +9,6 @@ Sara:
 
 Jon:
 - My personal stretch goal is to help incorporate AppleHealthKit data into user accounts. I'd like to be able to make user signup easy for people with an iOS device that has health data the user would like in their RunningMates profile. Currently only users who decide to manually input their data or sign up with strava can have a full experience of our app, which is somewhat limiting.
+
+Brian: 
+- Stretch Goal that currently isn't labeled as a stretch goal is highlighting strava data. I feel like the app is currently design well for non strava/ api users and I think the power of the app comes with the power of all your data. I think focussing on this data is a key priority for me. In addition, of things labeled as stretch goals, I think having an events page functionality will be a great way of keeping users active and returning to the app. It takes the pressure off matching with people but finding cool things to go do outside.
